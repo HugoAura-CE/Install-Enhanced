@@ -6,14 +6,14 @@
       "name": "[Rel] v0.3.1",
       "type": "release",
       "published_at": "2026-10-07T05:51:29Z",
-      "download_url": "https://github.com/blingbling-bow/HugoAura-Enhanced/releases/download/v0.3.1/aura.zip"
+      "download_url": "https://github.com/HugoAura-CE/Main-Enhanced/releases/download/v0.3.1/aura.zip"
     },
     {
       "tag": "v0.3.0",
       "name": "[Rel] v0.3.0",
       "type": "release",
       "published_at": "2026-09-26T12:02:28Z",
-      "download_url": "https://github.com/blingbling-bow/HugoAura-Enhanced/releases/download/v0.3.0/aura.zip"
+      "download_url": "https://github.com/HugoAura-CE/Main-Enhanced/releases/download/v0.3.0/aura.zip"
     }
   ],
   "prereleases": [
@@ -22,14 +22,14 @@
       "name": "[Pre] v0.2.0-rc2-p2",
       "type": "prerelease",
       "published_at": "2026-09-18T13:13:16Z",
-      "download_url": "https://github.com/blingbling-bow/HugoAura-Enhanced/releases/download/v0.2.0-rc2-p2/aura.zip"
+      "download_url": "https://github.com/HugoAura-CE/Main-Enhanced/releases/download/v0.2.0-rc2-p2/aura.zip"
     },
     {
       "tag": "v0.2.0-rc2-p1",
       "name": "[Pre] v0.2.0-rc2-p1",
       "type": "prerelease",
       "published_at": "2026-08-26T13:57:59Z",
-      "download_url": "https://github.com/blingbling-bow/HugoAura-Enhanced/releases/download/v0.2.0-rc2-p1/aura.zip"
+      "download_url": "https://github.com/HugoAura-CE/Main-Enhanced/releases/download/v0.2.0-rc2-p1/aura.zip"
     }
   ],
   "ci_builds": [
@@ -38,7 +38,7 @@
       "name": "HugoAura Auto Build Release (03829cb)",
       "type": "ci",
       "published_at": "2026-10-10T11:31:56Z",
-      "download_url": "https://github.com/blingbling-bow/HugoAura-Enhanced/releases/download/vAutoBuild-03829cb/aura.zip"
+      "download_url": "https://github.com/HugoAura-CE/Main-Enhanced/releases/download/vAutoBuild-03829cb/aura.zip"
     }
   ]
 }

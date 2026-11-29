@@ -187,7 +187,7 @@ def update_versions_file(versions_data: Dict, file_path: Path) -> bool:
 def main():
     """主函数"""
     # 配置
-    HUGOAURA_REPO = "blingbling-bow/HugoAura-Enhanced"
+    HUGOAURA_REPO = "HugoAura-CE/Main-Enhanced"
     github_token = os.getenv("GITHUB_TOKEN")
     
     if not github_token:
@@ -196,7 +196,7 @@ def main():
     
     # 获取脚本所在目录的项目根目录
     script_dir = Path(__file__)
-    project_root = script_dir.parent
+    project_root = script_dir.parents[1]
     versions_file = project_root / "src" / "app" / "public" / "versions.json"
     
     print(f"🚀 开始更新版本信息...")

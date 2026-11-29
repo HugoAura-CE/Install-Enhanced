@@ -4,17 +4,17 @@ HugoAura 的生命周期管理工具
 
 > [!TIP]
 >
-> 感谢 [@Vistaminc](https://github.com/Vistaminc) 的贡献, 目前 HugoAura-Install 已支持 GUI 图形化界面安装!
+> 感谢 [@Vistaminc](https://github.com/Vistaminc) 的贡献, 目前 HugoAura-Install-Enhanced 已支持 GUI 图形化界面安装!
 
 ## 简介
 
-这是一个用于 [HugoAura-Enhanced](https://github.com/blingbling-bow/HugoAura-Enhanced) 的管理工具, 支持安装以及备份管理等功能。
+这是一个用于 [HugoAura](https://github.com/HugoAura-CE/Main-Enhanced) 的管理工具, 支持安装以及备份管理等功能。
 
 ## 使用方法
 
 ### 基本用法
 
-1. 下载最新的 [Release](https://github.com/HugoAura-Devs/Install-Enhanced/releases) EXE 包
+1. 下载最新的 [Release](https://github.com/HugoAura-CE/Install-Enhanced/releases) EXE 包
 2. 以管理员身份运行 `AuraInstaller.exe`
 3. 按照提示选择版本并完成安装
 
@@ -33,7 +33,7 @@ options:
   --pre                 安装最新的预发行版本
   -d DIR, --dir DIR     指定希沃管家安装目录
   -y, --yes             非交互模式, 自动确认所有操作
-  --mirror MIRROR       优先使用的镜像源前缀, 需为 <镜像域名>/https://github.com/HugoAura-Devs/Main-Enhanced/releases/download 完整形式
+  --mirror MIRROR       优先使用的镜像源前缀, 需为 <镜像域名>/https://github.com/HugoAura-CE/Main-Enhanced/releases/download 完整形式
   --no-speedtest        跳过下载测速, 按内置顺序直接下载
   --dry-run             不进行实际安装操作, 仅执行下载流程
   --list-exit-codes     显示所有退出代码及其释义
@@ -58,7 +58,7 @@ HugoAura-Install.exe --cli -p "C:\path\to\aura.zip" -y
 HugoAura-Install.exe --cli -l -d "C:\Program Files (x86)\Seewo\SeewoService\SeewoService_1.0.0\SeewoServiceAssistant\resources" -y
 
 # 指定优先镜像源 (需含完整 GitHub 下载路径, 失败自动回退其余内置镜像与官方直连)
-HugoAura-Install.exe --cli -l -y --mirror "https://gh-proxy.example/https://github.com/HugoAura-Devs/Main-Enhanced/releases/download"
+HugoAura-Install.exe --cli -l -y --mirror "https://gh-proxy.example/https://github.com/HugoAura-CE/Main-Enhanced/releases/download"
 
 # 跳过测速直接按内置顺序下载 (自动化环境最省时)
 HugoAura-Install.exe --cli -l -y --no-speedtest
@@ -103,4 +103,4 @@ HugoAura-Install.exe --cli -l -y --no-speedtest
 
 欢迎提交 Issues 和 Pull Request!
 
-如有关于 HugoAura 的使用问题 / 建议, 请勿提交至本 Repo。请前往 [HugoAura 主项目](https://github.com/blingbling-bow/HugoAura-Enhanced) 提交 Issues。
+如有关于 HugoAura 的使用问题 / 建议, 请勿提交至本 Repo。请前往 [HugoAura 主项目](https://github.com/HugoAura-CE/Main-Enhanced) 提交 Issues。
